@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">मेश-एसओएस</string>
+    <string name="header_title">मेश-एसओएस | सुरक्षित नेटवर्क</string>
+    <string name="status_standby">● मेश स्टँडबाय (ऐकत आहे)</string>
+    <string name="btn_call_text">कॉल 112\n(सेल टॉवर)</string>
+    <string name="btn_sos_text">मेश एसओएस\n(ऑफलाईन)</string>
+    <string name="creator_credit">एकलव्य गोयल द्वारा भारतासाठी निर्मित</string>
+    <string name="sat_lock">सॅट-लॉक सक्रिय</string>
+    <string-array name="emergency_status_array">
+        <item>ढिगाऱ्यात अडकलो आहे</item>
+        <item>गंभीर वैद्यकीय आणीबाणी</item>
+        <item>अन्न/पाण्याची गरज</item>
+        <item>सुरक्षित पण अडकलो आहे</item>
+    </string-array>
+</resources>

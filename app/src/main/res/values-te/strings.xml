@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">మెష్-ఎస్ఓఎస్</string>
+    <string name="header_title">మెష్-ఎస్ఓఎస్ | ఫెయిల్-సేఫ్ నెట్‌వర్క్</string>
+    <string name="status_standby">● మెష్ స్టాండ్‌బై (వింటోంది)</string>
+    <string name="btn_call_text">కాల్ 112\n(సెల్ టవర్)</string>
+    <string name="btn_sos_text">మెష్ ఎస్ఓఎస్\n(ఆఫ్‌లైన్)</string>
+    <string name="creator_credit">ఏకలవ్య గోయల్ ద్వారా భారత్ కోసం నిర్మించబడింది</string>
+    <string name="sat_lock">శాట్-లాక్ యాక్టివ్</string>
+    <string-array name="emergency_status_array">
+        <item>శిథిలాల్లో చిక్కుకున్నాను</item>
+        <item>తీవ్రమైన వైద్య అత్యవసరం</item>
+        <item>ఆహారం/నీరు కావాలి</item>
+        <item>సురక్షితంగా ఉన్నాను కానీ చిక్కుకున్నాను</item>
+    </string-array>
+</resources>

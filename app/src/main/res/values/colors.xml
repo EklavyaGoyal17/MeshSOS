@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="gov_primary_dark">#263238</color> <color name="gov_background">#121212</color>   <color name="gov_card_bg">#1E1E1E</color>      <color name="gov_text_primary">#FFFFFF</color> <color name="gov_text_secondary">#B0BEC5</color> <color name="gov_alert_red">#D32F2F</color>    <color name="gov_status_green">#4CAF50</color> <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">મેશ-એસઓએસ</string>
+    <string name="header_title">મેશ-એસઓએસ | સુરક્ષિત નેટવર્ક</string>
+    <string name="status_standby">● મેશ સ્ટેન્ડબાય (સાંભળી રહ્યું છે)</string>
+    <string name="btn_call_text">કૉલ 112\n(સેલ ટાવર)</string>
+    <string name="btn_sos_text">મેશ એસઓએસ\n(ઑફલાઇન)</string>
+    <string name="creator_credit">એકલવ્ય ગોયલ દ્વારા ભારત માટે નિર્મિત</string>
+    <string name="sat_lock">સેટ-લૉક સક્રિય</string>
+    <string-array name="emergency_status_array">
+        <item>કાટમાળમાં ફસાયેલ</item>
+        <item>ગંભીર તબીબી કટોકટી</item>
+        <item>ખોરાક/પાણીની જરૂરિયાત</item>
+        <item>સુરક્ષિત પરંતુ ફસાયેલ</item>
+    </string-array>
+</resources>

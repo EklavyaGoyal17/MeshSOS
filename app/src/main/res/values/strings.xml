@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MeshSOS</string>
+    <string name="header_title">MeshSOS | Failsafe Network</string>
+    <string name="status_standby">● MESH STANDBY (Listening)</string>
+    <string name="btn_call_text">CALL 112\n(CELL TOWER)</string>
+    <string name="btn_sos_text">MESH SOS\n(OFFLINE)</string>
+    <string name="creator_credit">Engineered for Bharat by Eklavya Goyal</string>
+    <string name="sat_lock">Sat-Lock Active</string>
+
+    <string-array name="emergency_status_array">
+        <item>Trapped in Debris</item>
+        <item>Critical Medical Emergency</item>
+        <item>Need Food/Water</item>
+        <item>Safe but Stranded</item>
+    </string-array>
+</resources>

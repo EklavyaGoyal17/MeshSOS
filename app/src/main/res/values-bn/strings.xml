@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">মেশ-এসওএস</string>
+    <string name="header_title">মেশ-এসওএস | ফেইলসেফ নেটওয়ার্ক</string>
+    <string name="status_standby">● মেশ স্ট্যান্ডবাই (শুনছে)</string>
+    <string name="btn_call_text">কল 112\n(সেল টাওয়ার)</string>
+    <string name="btn_sos_text">মেশ এসওএস\n(অফলাইন)</string>
+    <string name="creator_credit">একলব্য গয়াল দ্বারা ভারতের জন্য নির্মিত</string>
+    <string name="sat_lock">স্যাট-লক সক্রিয়</string>
+    <string-array name="emergency_status_array">
+        <item>ধ্বংসস্তূপে আটকে আছি</item>
+        <item>গুরুতর চিকিৎসা জরুরি অবস্থা</item>
+        <item>খাবার/জলের প্রয়োজন</item>
+        <item>নিরাপদ কিন্তু আটকে আছি</item>
+    </string-array>
+</resources>

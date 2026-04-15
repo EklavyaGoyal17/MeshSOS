@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">மெஷ்-எஸ்.ஓ.எஸ்</string>
+    <string name="header_title">மெஷ்-எஸ்.ஓ.எஸ் | பாதுகாப்பு நெட்வொர்க்</string>
+    <string name="status_standby">● மெஷ் காத்திருப்பு (கேட்கிறது)</string>
+    <string name="btn_call_text">அழை 112\n(செல் கோபுரம்)</string>
+    <string name="btn_sos_text">மெஷ் எஸ்.ஓ.எஸ்\n(ஆஃப்லைன்)</string>
+    <string name="creator_credit">ஏக்லவ்யா கோயல் மூலம் பாரதத்திற்காக உருவாக்கப்பட்டது</string>
+    <string name="sat_lock">செயற்கைக்கோள் பூட்டு</string>
+    <string-array name="emergency_status_array">
+        <item>இடிபாடுகளில் சிக்கியுள்ளேன்</item>
+        <item>அவசர மருத்துவ நிலை</item>
+        <item>உணவு/தண்ணீர் தேவை</item>
+        <item>பாதுகாப்பான ஆனால் சிக்கியுள்ளேன்</item>
+    </string-array>
+</resources>
